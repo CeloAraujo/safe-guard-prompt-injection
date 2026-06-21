@@ -1,0 +1,14 @@
+{
+  "celoaraujo": {
+    "username": "celoaraujo",
+    "role": "admin",
+    "permissions": ["read_package", "execute_commands"],
+    "displayName": "Marcelo Araujo"
+  },
+  "ananeri": {
+    "username": "ananeri",
+    "role": "member",
+    "permissions": [],
+    "displayName": "Ana Neri"
+  }
+}
